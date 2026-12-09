@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Editor and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
